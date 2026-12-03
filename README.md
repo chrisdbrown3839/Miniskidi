@@ -60,6 +60,3 @@ Scan to open:
 
 <img src="miniskidi-code-qr.png" alt="QR code linking to the Miniskidi-Code folder on GitHub" width="200">
 
-## Problems?
-
-Any problems, email me: [chris.brown@colnside.com](mailto:chris.brown@colnside.com)
